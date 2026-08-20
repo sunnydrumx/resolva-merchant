@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Resolva Merchant — Crypto payments, settled in Naira</title>
+  <meta name="description" content="A polished frontend concept for Resolva Merchant.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="nav">
+    <a class="brand" href="#"><span class="brand-mark">R</span><span>resolva</span></a>
+    <nav><a href="#features">Features</a><a href="#how">How it works</a><a href="#business">For business</a></nav>
+    <div class="nav-actions"><button class="ghost" onclick="showToast('Demo login opened')">Log in</button><button class="primary" onclick="scrollToId('dashboard')">Open dashboard <span>↗</span></button></div>
+    <button class="menu" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> Crypto payments, made simple</div>
+        <h1>Accept crypto.<br><em>Get paid in Naira.</em></h1>
+        <p>Give your customers a faster way to pay while Resolva handles the conversion and settlement behind the scenes.</p>
+        <div class="hero-buttons"><button class="primary large" onclick="scrollToId('dashboard')">Explore merchant dashboard <span>→</span></button><button class="text-btn" onclick="scrollToId('how')">See how it works <span>↓</span></button></div>
+        <div class="trust-row"><div><strong>6+</strong><small>assets</small></div><div><strong>5+</strong><small>networks</small></div><div><strong>&lt;30s</strong><small>settlement</small></div><div><strong>24/7</strong><small>support</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="glow"></div>
+        <div class="phone-card">
+          <div class="card-top"><span>Merchant balance</span><button>•••</button></div>
+          <div class="balance">₦8,426,750<span>.40</span></div>
+          <div class="delta">↗ 12.8% <span>this month</span></div>
+          <div class="mini-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="card-bottom"><span>Available to settle</span><strong>₦2,180,400</strong></div>
+        </div>
+        <div class="floating-payment"><span class="coin usdc">●</span><div><strong>USDC payment</strong><small>Just now · confirmed</small></div><b>+ ₦186,420</b></div>
+      </div>
+    </section>
+
+    <section class="logos"><span>BUILT FOR</span><b>ONLINE STORES</b><b>CREATORS</b><b>AGENCIES</b><b>TRAVEL</b><b>RESTAURANTS</b></section>
+
+    <section id="features" class="section">
+      <div class="section-head"><div><div class="eyebrow">Why Resolva</div><h2>Everything you need to<br><em>accept crypto confidently.</em></h2></div><p>Designed for businesses that want borderless payments without adding crypto complexity to their operations.</p></div>
+      <div class="feature-grid">
+        <article><span class="icon">↗</span><h3>Instant settlement</h3><p>Track payments in real time and receive Naira directly in your bank account.</p><a href="#dashboard">View transactions →</a></article>
+        <article><span class="icon">⌁</span><h3>QR payments</h3><p>Create a payment request and let customers scan and pay from their crypto wallet.</p><a href="#checkout">Try a checkout →</a></article>
+        <article><span class="icon">◈</span><h3>Multi-chain</h3><p>Accept popular assets across Bitcoin, Base, BSC, Ethereum and Solana.</p><a href="#assets">Supported assets →</a></article>
+      </div>
+    </section>
+
+    <section id="dashboard" class="dashboard-section">
+      <div class="dashboard-shell">
+        <aside class="sidebar">
+          <div class="side-brand"><span class="brand-mark">R</span><span>resolva</span></div>
+          <div class="business-switch"><span class="avatar">N</span><div><strong>Nexa Gadgets</strong><small>Business account</small></div><span>⌄</span></div>
+          <div class="side-label">WORKSPACE</div>
+          <a class="side-link active" data-tab="overview" onclick="switchTab('overview')">▦ <span>Overview</span></a>
+          <a class="side-link" data-tab="payments" onclick="switchTab('payments')">↔ <span>Payments</span><b>3</b></a>
+          <a class="side-link" data-tab="checkout" onclick="switchTab('checkout')">▣ <span>Checkout</span></a>
+          <a class="side-link" data-tab="qr" onclick="switchTab('qr')">⌗ <span>QR codes</span></a>
+          <a class="side-link" data-tab="settings" onclick="switchTab('settings')">⚙ <span>Settings</span></a>
+          <div class="side-bottom"><a class="help">? <span>Help centre</span></a><div class="user"><span class="avatar">SO</span><div><strong>Store Owner</strong><small>Admin</small></div><span>•••</span></div></div>
+        </aside>
+
+        <div class="dash-main">
+          <div class="dash-top"><div><span class="crumb">Dashboard /</span><h2 id="tab-title">Overview</h2></div><div class="top-actions"><button class="icon-btn">⌕</button><button class="icon-btn">♧</button><button class="primary" onclick="switchTab('checkout')">+ Request payment</button></div></div>
+
+          <div id="overview" class="tab-pane active">
+            <div class="dash-grid">
+              <div class="stat-card dark"><div class="stat-label">Total received <span>ⓘ</span></div><div class="stat-value">₦12,684,920<span>.40</span></div><div class="stat-foot positive">↗ 18.4% <small>vs last month</small></div><div class="sparkline"></div></div>
+              <div class="stat-card"><div class="stat-label">Available balance</div><div class="stat-value">₦8,426,750<span>.40</span></div><div class="stat-foot">Last settlement 2m ago</div><button class="small-btn" onclick="showToast('Settlement request created')">Settle funds →</button></div>
+              <div class="stat-card"><div class="stat-label">Payments</div><div class="stat-value">1,284</div><div class="stat-foot positive">↗ 9.2% <small>vs last month</small></div></div>
+            </div>
+            <div class="dash-row">
+              <div class="panel wide"><div class="panel-head"><div><h3>Recent payments</h3><p>Latest activity across your business</p></div><button class="outline" onclick="switchTab('payments')">View all</button></div>
+                <div class="table"><div class="tr th"><span>Customer</span><span>Asset</span><span>Amount</span><span>Status</span></div>
+                  <div class="tr"><span><b>Michael Ade</b><small>TX · 3m ago</small></span><span><i class="coin usdc">●</i> USDC</span><span><b>₦186,420</b><small>2,000 USDC</small></span><span class="status done">● Completed</span></div>
+                  <div class="tr"><span><b>Amaka Stores</b><small>TX · 18m ago</small></span><span><i class="coin usdt">●</i> USDT</span><span><b>₦92,150</b><small>100 USDT</small></span><span class="status done">● Completed</span></div>
+                  <div class="tr"><span><b>Daniel K.</b><small>TX · 42m ago</small></span><span><i class="coin sol">●</i> SOL</span><span><b>₦54,780</b><small>0.42 SOL</small></span><span class="status pending">● Processing</span></div>
+                  <div class="tr"><span><b>Chidi N.</b><small>TX · 1h ago</small></span><span><i class="coin btc">●</i> BTC</span><span><b>₦420,000</b><small>0.003 BTC</small></span><span class="status done">● Completed</span></div>
+                </div></div>
+              <div class="panel"><div class="panel-head"><div><h3>Payment mix</h3><p>Last 30 days</p></div></div><div class="donut"><div><strong>₦12.6m</strong><small>total volume</small></div></div><div class="legend"><span><i class="usdc-dot"></i> USDC <b>42%</b></span><span><i class="usdt-dot"></i> USDT <b>31%</b></span><span><i class="btc-dot"></i> BTC <b>17%</b></span><span><i class="sol-dot"></i> SOL <b>10%</b></span></div></div>
+            </div>
+          </div>
+
+          <div id="payments" class="tab-pane"><div class="panel full"><div class="panel-head"><div><h3>All payments</h3><p>Track every crypto payment and settlement.</p></div><div><button class="outline">Export CSV</button></div></div><div class="filters"><button class="filter active">All</button><button class="filter">Completed</button><button class="filter">Processing</button><button class="filter">Failed</button><input placeholder="Search payment..."></div><div class="table"><div class="tr th"><span>Customer</span><span>Asset / network</span><span>Amount</span><span>Status</span></div>
+            <div class="tr"><span><b>Michael Ade</b><small>Aug 17 · 21:41</small></span><span>USDC · Base</span><span><b>₦186,420</b><small>$2,000.00</small></span><span class="status done">● Completed</span></div>
+            <div class="tr"><span><b>Amaka Stores</b><small>Aug 17 · 21:26</small></span><span>USDT · ERC20</span><span><b>₦92,150</b><small>$100.00</small></span><span class="status done">● Completed</span></div>
+            <div class="tr"><span><b>Daniel K.</b><small>Aug 17 · 21:02</small></span><span>SOL · Solana</span><span><b>₦54,780</b><small>0.42 SOL</small></span><span class="status pending">● Processing</span></div>
+            <div class="tr"><span><b>Chidi N.</b><small>Aug 17 · 20:31</small></span><span>BTC · Bitcoin</span><span><b>₦420,000</b><small>0.003 BTC</small></span><span class="status done">● Completed</span></div>
+            <div class="tr"><span><b>Sarah O.</b><small>Aug 17 · 19:50</small></span><span>ETH · Ethereum</span><span><b>₦318,600</b><small>0.08 ETH</small></span><span class="status done">● Completed</span></div>
+          </div></div></div>
+
+          <div id="checkout" class="tab-pane"><div class="checkout-layout"><div class="panel form-panel"><div class="panel-head"><div><h3>Create payment request</h3><p>Generate a secure payment page for your customer.</p></div></div><label>Amount to receive <div class="amount-input"><span>₦</span><input id="requestAmount" value="100,000"><select><option>NGN</option><option>USD</option></select></div></label><label>Payment asset<select class="wide-input"><option>USDC — USD Coin</option><option>USDT — Tether</option><option>BTC — Bitcoin</option><option>ETH — Ethereum</option><option>SOL — Solana</option></select></label><label>Customer reference<input class="wide-input" placeholder="e.g. INV-1024"></label><button class="primary full-btn" onclick="generatePayment()">Generate payment request →</button></div><div class="panel checkout-preview"><div class="preview-label">CUSTOMER PREVIEW</div><div class="checkout-card"><span class="mini-brand"><span class="brand-mark">R</span> resolva</span><small>Nexa Gadgets</small><h2>₦100,000</h2><p>Pay with USDC</p><div class="qr">▦<span>SCAN</span></div><div class="address">Payment request ready<br><b>Expires in 14:59</b></div><button class="dark-btn">Copy payment link</button></div></div></div></div>
+
+          <div id="qr" class="tab-pane"><div class="qr-layout"><div class="panel"><div class="panel-head"><div><h3>Your payment QR</h3><p>Display this at your counter or on invoices.</p></div></div><div class="big-qr"><div>R</div></div><button class="primary full-btn" onclick="showToast('QR code download started')">Download QR code</button></div><div class="panel"><h3>QR payment settings</h3><p class="muted">Choose how customers interact with your QR payment.</p><div class="setting"><div><b>Open amount</b><small>Let customers enter the amount</small></div><div class="toggle on" onclick="this.classList.toggle('on')"><i></i></div></div><div class="setting"><div><b>USDC payments</b><small>Accept USDC across supported networks</small></div><div class="toggle on" onclick="this.classList.toggle('on')"><i></i></div></div><div class="setting"><div><b>USDT payments</b><small>Accept USDT across supported networks</small></div><div class="toggle on" onclick="this.classList.toggle('on')"><i></i></div></div></div></div></div>
+
+          <div id="settings" class="tab-pane"><div class="panel full"><div class="panel-head"><div><h3>Business settings</h3><p>Manage your merchant profile and settlement details.</p></div></div><div class="settings-grid"><label>Business name<input value="Nexa Gadgets"></label><label>Settlement currency<input value="Nigerian Naira (NGN)"></label><label>Account number<input value="•••• 4821"></label><label>Support email<input value="hello@nexagadgets.ng"></label></div><button class="primary" onclick="showToast('Settings saved')">Save changes</button></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section how"><div class="section-head centered"><div><div class="eyebrow">Simple by design</div><h2>From crypto to bank.<br><em>Without the complexity.</em></h2></div></div><div class="steps"><div><span>01</span><h3>Create your account</h3><p>Complete KYB and connect your Naira settlement account.</p></div><div><span>02</span><h3>Share payment details</h3><p>Generate a checkout link or QR code for your customer.</p></div><div><span>03</span><h3>Get paid in Naira</h3><p>Your customer pays in crypto and you receive Naira.</p></div></div></section>
+
+    <section id="business" class="cta"><div><div class="eyebrow">Built for modern business</div><h2>Let crypto be a payment method,<br><em>not a new problem.</em></h2><p>Give your customers more ways to pay while keeping your business finances simple.</p><button class="primary large" onclick="scrollToId('dashboard')">Explore the experience →</button></div><div class="orb"><div class="orb-core">R</div></div></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">R</span><span>resolva</span></a><span>Crypto → Bank. Instantly.</span><span>© 2026 Resolva Merchant concept</span></footer>
+</div>
+<div id="toast" class="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
