@@ -35,3 +35,8 @@ Then visit `http://localhost:8000`.
 ## Important
 
 This is a frontend prototype. It does not connect to real wallets, banking systems, payment processors, or Resolva APIs.
+
+
+## Design direction
+
+The redesign emphasizes clarity, trust, strong calls to action, accessible payment flows, and a richer digital-product experience. General inspiration was taken from successful service platforms that use clear navigation, prominent action paths, simple payment forms, and an ecosystem-style presentation of services. It does not reproduce another organization's branding, logos, or proprietary assets.
